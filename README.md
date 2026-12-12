@@ -32,7 +32,7 @@ I try my best to conform to Google Style
 I am currently doing a walkthrough of Liang's Intro to Java 9th edition. You can find it here: 
 
 ##Arrangement
-Each folder should contain the assignment as a readme file as well as my solution and any other elements necessary to test the program's functionality. For now, the order represents the assigned order which can be interpreted as an order of ascending difficulty.
+Each folder should contain the assignment as a readme file as well as my solution and any other elements necessary to test the program's functionality. For now, the order represents the assigned order which can be interpreted as an order of ascending difficulty. okk
 
 ##Index
 1. [Group One](https://github.com/aJetHorn/Intermediate-Java/tree/master/Group1)
